@@ -327,6 +327,7 @@ section[id] { scroll-margin-top: 76px; }
 .empresas-pedido summary { cursor: pointer; background: #fff; color: #0E3B22; font-weight: 700; font-size: 18px; border-radius: 6px; padding: 14px; text-align: center; list-style: none; }
 .empresas-pedido summary::-webkit-details-marker { display: none; }
 .empresas-pedido[open] summary { display: none; }
+.pie-mail { grid-column: 1 / -1; font-size: 15px; white-space: nowrap; }
 .pie a, .pie dt, .pie dd { opacity: 1; }
 
 @media (max-width: 1023px) {

@@ -668,10 +668,6 @@ video {
   margin-bottom: 1.5rem;
 }
 
-.mb-8{
-  margin-bottom: 2rem;
-}
-
 .me-6{
   margin-inline-end: 1.5rem;
 }
@@ -690,6 +686,10 @@ video {
 
 .mt-2{
   margin-top: 0.5rem;
+}
+
+.mt-6{
+  margin-top: 1.5rem;
 }
 
 .block{
@@ -1916,6 +1916,12 @@ section[id] {
 
 .empresas-pedido[open] summary {
   display: none;
+}
+
+.pie-mail {
+  grid-column: 1 / -1;
+  font-size: 15px;
+  white-space: nowrap;
 }
 
 .pie a, .pie dt, .pie dd {

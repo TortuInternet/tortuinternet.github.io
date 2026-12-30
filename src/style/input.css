@@ -100,53 +100,127 @@
   position: relative;
   z-index: 1;
   width: 100%;
-  height: 420px;
+  height: auto;
+  aspect-ratio: 3 / 2;
   object-fit: cover;
-  object-position: 50% 30%;
 }
 
-.portada-senal {
-  display: none;
+.empresas-foto {
+  width: 100%;
+  height: 300px;
+  object-fit: cover;
+  object-position: 50% 25%;
+  border-radius: 14px;
+  margin-bottom: 28px;
 }
 
 @media (min-width: 1024px) {
   .portada {
-    grid-template-columns: 54% 46%;
-    min-height: 720px;
-    height: 88vh;
-    max-height: 900px;
+    grid-template-columns: 40% 60%;
+    min-height: 680px;
+    padding-top: 82px;
   }
 
   .portada-texto {
     justify-content: center;
-    padding: 100px 72px 60px 80px;
+    padding: 32px 40px 32px 64px;
   }
 
   .portada-texto h1 {
-    font-size: 64px;
+    font-size: 52px;
   }
 
   .portada-sub {
-    font-size: 30px;
+    font-size: 27px;
   }
 
   .portada-foto {
-    position: absolute;
-    right: 0;
-    top: 0;
-    width: 46%;
+    aspect-ratio: auto;
     height: 100%;
-    object-position: 50% 22%;
+    object-position: 50% 50%;
   }
+}
 
-  .portada-senal {
-    display: block;
-    position: absolute;
-    right: 46%;
-    bottom: 0;
-    width: 230px;
-    height: 230px;
-  }
+/* --------------------------------- Captación ------------------------------------------ */
+
+.btn-verde, .btn-blanco, .btn-oscuro {
+  display: inline-block;
+  font-family: "Lato", sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  border-radius: 6px;
+  padding: 14px 26px;
+  text-align: center;
+}
+.btn-verde { background: #157A36; color: #fff; }
+.btn-blanco { background: #fff; color: #0E3B22; }
+.btn-oscuro { background: #0E3B22; color: #fff; }
+
+.confianza {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 20px;
+  padding: 32px 24px;
+  background: #E3F1E4;
+  color: #0E3B22;
+}
+.confianza div { display: flex; flex-direction: column; gap: 4px; }
+.confianza strong { font-size: 20px; line-height: 1.2; }
+.confianza span { font-size: 16px; }
+
+.tv { padding: 32px 24px; }
+.tv-caja {
+  max-width: 1200px;
+  margin: 0 auto;
+  background: #0E3B22;
+  color: #fff;
+  border-radius: 20px;
+  padding: 40px 28px;
+  display: grid;
+  gap: 32px;
+  align-items: center;
+}
+.tv-texto { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; font-size: 19px; }
+.tv-etiqueta { background: #FFCC00; color: #12261B; font-weight: 800; font-size: 16px; border-radius: 30px; padding: 6px 16px; }
+.tv-dibujo { width: 100%; max-width: 420px; margin: 0 auto; }
+
+.tv h2, .pasos h2, .cobertura h2, .cierre h2 { font-weight: 900; font-size: 34px; line-height: 1.12; }
+
+.pasos { max-width: 1200px; margin: 0 auto; padding: 64px 24px; color: #0E3B22; }
+.pasos ol { display: grid; gap: 28px; margin-top: 32px; }
+.pasos li span {
+  display: flex; align-items: center; justify-content: center;
+  width: 52px; height: 52px; border-radius: 50%;
+  background: #FFCC00; color: #12261B; font-weight: 900; font-size: 24px; margin-bottom: 14px;
+}
+.pasos h3 { font-weight: 800; font-size: 22px; margin-bottom: 6px; }
+.pasos p { font-size: 18px; color: #2B4034; }
+
+.cobertura { background: #E3F1E4; color: #0E3B22; padding: 56px 24px; display: grid; gap: 32px; }
+.cobertura p { font-size: 19px; margin-top: 16px; }
+.cobertura .cobertura-nota { font-size: 16px; }
+.cobertura form { background: #fff; border-radius: 16px; padding: 28px; display: grid; gap: 18px; }
+.cobertura label { font-weight: 700; font-size: 16px; }
+.cobertura input, .cobertura select {
+  display: block; width: 100%; margin-top: 6px; padding: 12px; font-weight: 400; font-size: 16px;
+  border: 1px solid #8FA596; border-radius: 6px; background: #fff; color: #12261B;
+}
+
+.motivos { display: grid; gap: 20px; margin-top: 48px; text-align: left; }
+.motivos div { background: #E3F1E4; color: #0E3B22; border-radius: 14px; padding: 24px; }
+.motivos h3 { font-weight: 800; font-size: 20px; margin-bottom: 6px; }
+.motivos p { font-size: 17px; }
+
+.cierre { background: #FFCC00; color: #12261B; text-align: center; padding: 56px 24px; }
+.cierre p { font-size: 18px; margin: 12px 0 24px; }
+
+@media (min-width: 1024px) {
+  .confianza { grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 32px 80px; }
+  .tv-caja { grid-template-columns: 3fr 2fr; padding: 52px 64px; }
+  .tv h2, .pasos h2, .cobertura h2, .cierre h2 { font-size: 44px; }
+  .pasos ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
+  .cobertura { grid-template-columns: 1fr 1fr; gap: 64px; padding: 72px max(80px, calc((100vw - 1200px) / 2)); align-items: center; }
+  .motivos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 
 /* --------------------------------- Carrousel ------------------------------------------ */

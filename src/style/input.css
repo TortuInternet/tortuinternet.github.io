@@ -37,7 +37,7 @@
 }
 .menu-celu > a { padding: 11px 14px; border-radius: 8px; font-weight: 700; font-size: 16px; line-height: 1.35; color: #0E3B22; }
 .menu-celu > a:hover, .menu-celu > a:active { background: #E3F1E4; }
-.menu-botones { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; padding-top: 10px; border-top: 1px solid #D3E3D5; }
+.menu-botones { display: grid; gap: 8px; margin-top: 6px; padding-top: 10px; border-top: 1px solid #D3E3D5; }
 .menu-botones a { background: #157A36; color: #fff; font-weight: 700; font-size: 16px; text-align: center; border-radius: 8px; padding: 11px 6px; }
 .menu-fondo { display: none; }
 #sidebar-active:checked ~ .menu-fondo { display: block; position: fixed; inset: 0; z-index: 55; }

@@ -68,6 +68,15 @@
   line-height: 1.08;
 }
 
+.portada-texto h1 span {
+  display: block;
+}
+
+.portada-detalle {
+  font-size: 20px;
+  line-height: 1.45;
+}
+
 .portada-sub {
   font-size: 24px;
   line-height: 1.5;
@@ -89,6 +98,11 @@
 }
 
 .portada-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  white-space: nowrap;
   font-family: "Lato", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -127,7 +141,12 @@
   }
 
   .portada-texto h1 {
-    font-size: 52px;
+    font-size: 50px;
+    text-wrap: balance;
+  }
+
+  .portada-texto h1 span {
+    display: inline;
   }
 
   .portada-sub {
@@ -138,6 +157,24 @@
     aspect-ratio: auto;
     height: 100%;
     object-position: 50% 50%;
+  }
+}
+
+.titulo {
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 900;
+  font-size: 27px;
+  line-height: 1.12;
+  color: #0E3B22;
+}
+
+#empresas .titulo {
+  color: #fff;
+}
+
+@media (min-width: 1024px) {
+  .titulo {
+    font-size: 44px;
   }
 }
 
@@ -234,7 +271,7 @@
   .tv h2, .pasos h2, .cobertura h2, .cierre h2 { font-size: 44px; }
   .pasos ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
   .cobertura { grid-template-columns: 1fr 1fr; gap: 64px; padding: 72px max(80px, calc((100vw - 1200px) / 2)); align-items: center; }
-  .elegirnos h2, .resenas h2 { font-size: 38px; }
+  .elegirnos h2, .resenas h2 { font-size: 44px; }
   .elegirnos-iconos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .elegirnos-motivos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .resenas-grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -270,13 +307,16 @@
 
   .tv h2, .pasos h2, .cobertura h2, .cierre h2, .elegirnos h2, .resenas h2 { font-size: 27px; }
 
-  .portada-texto { padding: 92px 24px 22px; gap: 12px; }
-  .portada-texto h1 { font-size: 35px; }
-  .portada-sub { font-size: 21px; }
-  .portada-texto .text-xl { font-size: 17px; line-height: 1.4; }
-  .portada-botones { flex-wrap: nowrap; gap: 10px; }
-  .portada-btn { flex: 1 1 auto; padding: 13px 10px; font-size: 16px; text-align: center; }
+  .portada-texto { padding: 104px 24px 28px; gap: 14px; }
+  .portada-texto h1 { font-size: clamp(27px, 8.2vw, 40px); line-height: 1.12; letter-spacing: -0.3px; }
+  .portada-sub { font-size: clamp(17px, 4.9vw, 22px); white-space: nowrap; }
+  .portada-sub span { padding: 2px 8px; }
+  .portada-detalle { font-size: 17px; line-height: 1.45; }
+  .portada-botones { flex-wrap: nowrap; gap: 10px; margin-top: 6px; }
+  .portada-btn { flex: 1 1 0; padding: 12px 6px; font-size: 16px; }
 
+  .whatsapp { width: 52px; height: 52px; bottom: 14px; right: 14px; }
+  .whatsapp-icon { font-size: 42px; margin-top: 5px; }
   .confianza { gap: 12px 16px; padding: 18px 24px; }
   .confianza strong { font-size: 17px; }
   .confianza span { font-size: 14px; line-height: 1.3; }

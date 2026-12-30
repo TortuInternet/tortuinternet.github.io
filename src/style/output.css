@@ -677,8 +677,8 @@ video {
   margin-bottom: 1.25rem;
 }
 
-.mb-8{
-  margin-bottom: 2rem;
+.mb-6{
+  margin-bottom: 1.5rem;
 }
 
 .me-6{
@@ -1164,16 +1164,8 @@ video {
   font-weight: 600;
 }
 
-.leading-\[27px\]{
-  line-height: 27px;
-}
-
-.leading-\[50px\]{
-  line-height: 50px;
-}
-
-.leading-tight{
-  line-height: 1.25;
+.leading-\[1\.45\]{
+  line-height: 1.45;
 }
 
 .text-\[\#000000ac\]{
@@ -1184,9 +1176,9 @@ video {
   color: #1FA83A50;
 }
 
-.text-\[\#717F87\]{
+.text-\[\#56655C\]{
   --tw-text-opacity: 1;
-  color: rgb(113 127 135 / var(--tw-text-opacity));
+  color: rgb(86 101 92 / var(--tw-text-opacity));
 }
 
 .text-\[\#fff\]{
@@ -1236,9 +1228,10 @@ video {
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
-.shadow-negative{
-  --tw-shadow-color: #040404;
-  --tw-shadow: var(--tw-shadow-colored);
+.shadow-md{
+  --tw-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.1), 0 2px 4px -2px rgb(0 0 0 / 0.1);
+  --tw-shadow-colored: 0 4px 6px -1px var(--tw-shadow-color), 0 2px 4px -2px var(--tw-shadow-color);
+  box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
 }
 
 .outline-none{
@@ -1328,6 +1321,15 @@ video {
   line-height: 1.08;
 }
 
+.portada-texto h1 span {
+  display: block;
+}
+
+.portada-detalle {
+  font-size: 20px;
+  line-height: 1.45;
+}
+
 .portada-sub {
   font-size: 24px;
   line-height: 1.5;
@@ -1349,6 +1351,11 @@ video {
 }
 
 .portada-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #fff;
+  white-space: nowrap;
   font-family: "Lato", sans-serif;
   font-weight: 700;
   font-size: 18px;
@@ -1390,7 +1397,12 @@ video {
   }
 
   .portada-texto h1 {
-    font-size: 52px;
+    font-size: 50px;
+    text-wrap: balance;
+  }
+
+  .portada-texto h1 span {
+    display: inline;
   }
 
   .portada-sub {
@@ -1402,6 +1414,24 @@ video {
     height: 100%;
     -o-object-position: 50% 50%;
        object-position: 50% 50%;
+  }
+}
+
+.titulo {
+  font-family: "Red Hat Display", sans-serif;
+  font-weight: 900;
+  font-size: 27px;
+  line-height: 1.12;
+  color: #0E3B22;
+}
+
+#empresas .titulo {
+  color: #fff;
+}
+
+@media (min-width: 1024px) {
+  .titulo {
+    font-size: 44px;
   }
 }
 
@@ -1741,7 +1771,7 @@ video {
   }
 
   .elegirnos h2, .resenas h2 {
-    font-size: 38px;
+    font-size: 44px;
   }
 
   .elegirnos-iconos {
@@ -1850,33 +1880,52 @@ video {
   }
 
   .portada-texto {
-    padding: 92px 24px 22px;
-    gap: 12px;
+    padding: 104px 24px 28px;
+    gap: 14px;
   }
 
   .portada-texto h1 {
-    font-size: 35px;
+    font-size: clamp(27px, 8.2vw, 40px);
+    line-height: 1.12;
+    letter-spacing: -0.3px;
   }
 
   .portada-sub {
-    font-size: 21px;
+    font-size: clamp(17px, 4.9vw, 22px);
+    white-space: nowrap;
   }
 
-  .portada-texto .text-xl {
+  .portada-sub span {
+    padding: 2px 8px;
+  }
+
+  .portada-detalle {
     font-size: 17px;
-    line-height: 1.4;
+    line-height: 1.45;
   }
 
   .portada-botones {
     flex-wrap: nowrap;
     gap: 10px;
+    margin-top: 6px;
   }
 
   .portada-btn {
-    flex: 1 1 auto;
-    padding: 13px 10px;
+    flex: 1 1 0;
+    padding: 12px 6px;
     font-size: 16px;
-    text-align: center;
+  }
+
+  .whatsapp {
+    width: 52px;
+    height: 52px;
+    bottom: 14px;
+    right: 14px;
+  }
+
+  .whatsapp-icon {
+    font-size: 42px;
+    margin-top: 5px;
   }
 
   .confianza {
@@ -2346,11 +2395,6 @@ video {
   .sm\:text-center{
     text-align: center;
   }
-
-  .sm\:text-5xl{
-    font-size: 3rem;
-    line-height: 1;
-  }
 }
 
 @media (min-width: 768px){
@@ -2405,6 +2449,11 @@ video {
 
   .md\:p-8{
     padding: 2rem;
+  }
+
+  .md\:px-0{
+    padding-left: 0px;
+    padding-right: 0px;
   }
 
   .md\:px-4{
@@ -2496,11 +2545,6 @@ video {
 
   .lg\:text-end{
     text-align: end;
-  }
-
-  .lg\:text-4xl{
-    font-size: 2.25rem;
-    line-height: 2.5rem;
   }
 }
 

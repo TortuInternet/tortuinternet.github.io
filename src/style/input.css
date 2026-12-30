@@ -26,7 +26,7 @@
   height: 60px;
   bottom: 20px; /*!*/
   right: 20px;
-  background-color: #24ab15;
+  background-color: #1FA83A;
   color: #fff;
   border-radius: 50px;
   text-align: center;
@@ -71,7 +71,7 @@
 }
 
 .next {
-  color: #24ab15 !important;
+  color: #1FA83A !important;
   opacity: 0.3 !important;
 }
 
@@ -80,7 +80,7 @@
 }
 
 .prev {
-  color: #24ab15 !important;
+  color: #1FA83A !important;
   opacity: 0.3 !important;
 }
 
@@ -89,7 +89,7 @@
 }
 
 .swiper-pagination-bullet {
-  background: #24ab15 !important;
+  background: #1FA83A !important;
 }
 
 /* --------------------------------- Plans ------------------------------------------ */
@@ -111,7 +111,7 @@
 }
 
 .card-title {
-  background-color: #08520f;
+  background-color: #0E3B22;
   color: #ffffff;
   text-align: center;
   /* line-height: 0.9; */
@@ -145,24 +145,24 @@
   text-transform: uppercase;
   color: #fff;
   border: 2px solid transparent;
-  background: #08520f;
+  background: #0E3B22;
   border-radius: 3px;
   /* transition: all 0.75s ease-out ; */
 }
 
 .card-button:hover {
-  background: #e4f3ce;
-  outline: #24ab15 1px solid;
-  color: #24ab15;
+  background: #E3F1E4;
+  outline: #1FA83A 1px solid;
+  color: #1FA83A;
 }
 
 .card-button:active {
-  background: #24ab15;
+  background: #1FA83A;
   color: #fff;
 }
 
 .check {
-  color: #24ab15;
+  color: #1FA83A;
 }
 
 .promo {
@@ -174,12 +174,12 @@
 .promo_fix {
   border-top-left-radius: 8px;
   border-top-right-radius: 8px;
-  background: #036994;
+  background: #0E3B22;
 }
 
 .promo::before {
-  background: #24ab15;
-  color: #fff;
+  background: #FFCC00;
+  color: #12261B;
   content: "¡Plan más solicitado!";
   width: 100%;
   padding: 2px 0 6px 0;
@@ -199,7 +199,7 @@
 .square {
   /* box-shadow: rgba(5, 180, 95, 0.423) 0px 20px 24px; */
   /* box-shadow: rgba(5, 180, 95, 0.423) 8px 8px 15px; */
-  background: #08520f;
+  background: #0E3B22;
 }
 
 .left {

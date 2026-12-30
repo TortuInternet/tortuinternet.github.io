@@ -9,9 +9,9 @@ module.exports = {
         lato: ['"Lato"', "sans-serif"],
       },
       colors: {
-        "accent-green": "#24AB15",
-        "sec-green": "#08520F",
-        "light-green": "#E4F3CE",
+        "accent-green": "#1FA83A",
+        "sec-green": "#0E3B22",
+        "light-green": "#E3F1E4",
         negative: "#040404",
         positive: "#f3f3f3",
       },

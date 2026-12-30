@@ -1,0 +1,15 @@
+name: Prueba de computadoras
+on:
+  push:
+    branches: [prueba-publicacion]
+permissions: {}
+jobs:
+  prueba:
+    strategy:
+      fail-fast: false
+      matrix:
+        so: [ubuntu-latest, ubuntu-24.04, ubuntu-22.04, ubuntu-24.04-arm, windows-latest]
+    runs-on: ${{ matrix.so }}
+    timeout-minutes: 3
+    steps:
+      - run: echo "funciona"

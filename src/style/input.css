@@ -175,14 +175,12 @@
   background: #0E3B22;
   color: #fff;
   border-radius: 20px;
-  padding: 40px 28px;
+  overflow: hidden;
   display: grid;
-  gap: 32px;
-  align-items: center;
 }
-.tv-texto { display: flex; flex-direction: column; align-items: flex-start; gap: 16px; font-size: 19px; }
+.tv-texto { padding: 40px 28px; justify-content: center; display: flex; flex-direction: column; align-items: flex-start; gap: 16px; font-size: 19px; }
 .tv-etiqueta { background: #FFCC00; color: #12261B; font-weight: 800; font-size: 16px; border-radius: 30px; padding: 6px 16px; }
-.tv-dibujo { width: 100%; max-width: 420px; margin: 0 auto; }
+.tv-foto { width: 100%; height: 100%; min-height: 260px; object-fit: cover; }
 
 .tv h2, .pasos h2, .cobertura h2, .cierre h2 { font-weight: 900; font-size: 34px; line-height: 1.12; }
 
@@ -206,21 +204,40 @@
   border: 1px solid #8FA596; border-radius: 6px; background: #fff; color: #12261B;
 }
 
-.motivos { display: grid; gap: 20px; margin-top: 48px; text-align: left; }
-.motivos div { background: #E3F1E4; color: #0E3B22; border-radius: 14px; padding: 24px; }
-.motivos h3 { font-weight: 800; font-size: 20px; margin-bottom: 6px; }
-.motivos p { font-size: 17px; }
+.elegirnos { max-width: 1200px; margin: 0 auto; padding: 44px 24px; color: #0E3B22; }
+.elegirnos h2, .resenas h2 { font-weight: 900; font-size: 30px; line-height: 1.15; }
+.elegirnos-iconos { display: grid; gap: 12px; margin-top: 20px; }
+.elegirnos-iconos li { display: flex; align-items: center; gap: 12px; font-weight: 700; font-size: 17px; }
+.elegirnos-iconos img { width: 40px; height: 40px; }
+.elegirnos-motivos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; margin-top: 22px; padding-top: 22px; border-top: 2px solid #D3E3D5; font-size: 16px; line-height: 1.4; }
+.elegirnos-motivos strong { display: block; font-size: 18px; line-height: 1.25; margin-bottom: 2px; }
+
+.resenas { background: #F6F8F2; color: #0E3B22; padding: 48px 24px; }
+.resenas > * { max-width: 1152px; margin-inline: auto; }
+.resenas-grilla { display: grid; gap: 20px; margin-top: 24px; }
+.resenas figure, .resenas-pedido { background: #fff; border-radius: 16px; padding: 26px; display: flex; flex-direction: column; gap: 14px; }
+.resenas blockquote { font-size: 20px; line-height: 1.4; flex-grow: 1; }
+.resenas figcaption { font-size: 16px; }
+.resenas-pedido { background: #0E3B22; color: #fff; align-items: flex-start; }
+.resenas-pedido h3 { font-weight: 800; font-size: 22px; }
+.resenas-pedido p { font-size: 18px; flex-grow: 1; }
+.estrellas { width: 120px; height: 24px; }
+.resenas-todas { display: block; margin-top: 20px; font-weight: 700; text-decoration: underline; }
 
 .cierre { background: #FFCC00; color: #12261B; text-align: center; padding: 56px 24px; }
 .cierre p { font-size: 18px; margin: 12px 0 24px; }
 
 @media (min-width: 1024px) {
   .confianza { grid-template-columns: repeat(4, minmax(0, 1fr)); padding: 32px 80px; }
-  .tv-caja { grid-template-columns: 3fr 2fr; padding: 52px 64px; }
+  .tv-caja { grid-template-columns: 1fr 1fr; }
+  .tv-texto { padding: 56px; }
   .tv h2, .pasos h2, .cobertura h2, .cierre h2 { font-size: 44px; }
   .pasos ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
   .cobertura { grid-template-columns: 1fr 1fr; gap: 64px; padding: 72px max(80px, calc((100vw - 1200px) / 2)); align-items: center; }
-  .motivos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .elegirnos h2, .resenas h2 { font-size: 38px; }
+  .elegirnos-iconos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .elegirnos-motivos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+  .resenas-grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 }
 
 /* --------------------------------- Carrousel ------------------------------------------ */

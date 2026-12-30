@@ -181,7 +181,7 @@
     </section>
 
     <!-- Section-Plans-Start -->
-    <section class="m-auto py-4 pt-20 " id="plans">
+    <section class="m-auto py-4 pt-10 md:pt-20" id="plans">
 
         <div class="flex flex-wrap flex-col md:flex-row items-center text-center md:text-start">
         
@@ -369,18 +369,18 @@
             </div>
             <!-- ----------------------------------- CARROUSEL ---------------------------------------------- -->
 
-            <div class="grid place-items-center p-8 md:p-0">
+            <div class="grid place-items-center px-6 pb-4 md:p-0">
 
-                    <dl class=" text-center md:text-start text-sm text-[#717F87] mx-auto">
-
-                        <dt class="font-extrabold opacity-95">Las velocidades obtenidas mediante WiFi pueden fluctuar por diversos factores, como:</dt>
-                            <dd class="ms-8 opacity-90">   - Distancia hasta el dispositivo</dd>
-                            <dd class="ms-8 opacity-90">   - Interferencias inalámbricas (microondas, teléfonos inalámbricos, otras señales WiFi, etc.)</dd>
-                            <dd class="ms-8 opacity-90">   - Uso simultáneo de varios dispositivos</dd>
-                            <dd class="ms-8 opacity-90">   - Repetidores WiFi y/o routers instalados de forma particular</dd>
-                            <dd class="ms-8 opacity-90">   - Tipos de dispositivos conectados, de los que la empresa no se responsabiliza</dd>
-
-                    </dl>
+                    <details class="nota-wifi">
+                        <summary>La velocidad por WiFi puede variar. Ver por qué</summary>
+                        <ul>
+                            <li>Distancia hasta el dispositivo</li>
+                            <li>Interferencias inalámbricas (microondas, teléfonos inalámbricos, otras señales WiFi, etc.)</li>
+                            <li>Uso simultáneo de varios dispositivos</li>
+                            <li>Repetidores WiFi o routers instalados de forma particular</li>
+                            <li>Tipos de dispositivos conectados, de los que la empresa no se responsabiliza</li>
+                        </ul>
+                    </details>
 
             </div>
 
@@ -403,7 +403,7 @@
     <!-- Cómo contratar -->
     <section class="pasos" id="contratar">
         <h2 class="font-redHat">Tener internet es simple</h2>
-        <ol>
+        <ol class="desliza">
             <li><span>1</span><h3>Pasanos tu dirección</h3><p>Por WhatsApp o con el formulario de abajo.</p></li>
             <li><span>2</span><h3>Elegí tu plan</h3><p>Te decimos si llegamos con fibra o antena y cuánto pagás.</p></li>
             <li><span>3</span><h3>Coordinamos el día</h3><p>Un técnico va a tu domicilio, confirma la cobertura e instala.</p></li>
@@ -459,7 +459,7 @@
     <!-- Reseñas: textos reales, copiados tal cual de Google -->
     <section class="resenas" id="resenas">
         <h2 class="font-redHat">Lo que dicen nuestros clientes</h2>
-        <div class="resenas-grilla">
+        <div class="resenas-grilla desliza">
             <figure><svg class="estrellas" viewBox="0 0 120 24" role="img" aria-label="5 estrellas de 5"><path transform="translate(0 0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.7l-6.4 3.6 1.6-7.1L1.800 9.400l7.200-.8z" fill="#FFCC00" stroke="#B88A00" stroke-width="1"/><path transform="translate(24 0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.7l-6.4 3.6 1.6-7.1L1.800 9.400l7.200-.8z" fill="#FFCC00" stroke="#B88A00" stroke-width="1"/><path transform="translate(48 0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.7l-6.4 3.6 1.6-7.1L1.800 9.400l7.200-.8z" fill="#FFCC00" stroke="#B88A00" stroke-width="1"/><path transform="translate(72 0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.7l-6.4 3.6 1.6-7.1L1.800 9.400l7.200-.8z" fill="#FFCC00" stroke="#B88A00" stroke-width="1"/><path transform="translate(96 0)" d="M12 2l3 6.6 7.2.8-5.4 4.8 1.6 7.1L12 17.7l-6.4 3.6 1.6-7.1L1.800 9.400l7.200-.8z" fill="#FFCC00" stroke="#B88A00" stroke-width="1"/></svg>
                 <blockquote>“Muy buen servicio. Recomiendo por relación precio-calidad. Responden enseguida.”</blockquote>
                 <figcaption><strong>Melanie D.</strong> · Opinión en Google</figcaption></figure>
@@ -475,14 +475,16 @@
 
 
     <!-- Empresas Start -->
-    <section class="bg-sec-green text-white py-20 px-4" id="empresas">
-        <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+    <section class="bg-sec-green text-white py-10 lg:py-20 px-4" id="empresas">
+        <div class="max-w-5xl mx-auto grid grid-cols-1 lg:grid-cols-2 gap-6 lg:gap-12 items-center">
             <div>
                 <img src="./src/img/comercio-conectado.jpg" alt="Comerciante cobrando con un lector de tarjetas conectado a internet" class="empresas-foto">
-                <h2 class="text-4xl font-bold leading-tight mb-6">Internet para comercios y empresas</h2>
+                <h2 class="text-3xl lg:text-4xl font-bold leading-tight mb-4 lg:mb-6">Internet para comercios y empresas</h2>
                 <p class="text-lg mb-4">Servicio dedicado por fibra o enlace punto a punto, con cotización a medida.</p>
                 <p class="text-lg">Dejanos tus datos y te respondemos por WhatsApp.</p>
             </div>
+            <details class="empresas-pedido">
+            <summary>Pedir cotización</summary>
             <form action="https://formsubmit.co/tortuinternet.facturacion@gmail.com" method="POST" class="bg-white text-negative rounded-lg p-6 grid gap-4 shadow-2xl">
                 <input type="hidden" name="_subject" value="Pedido de cotización desde la web - Empresas">
                 <input type="hidden" name="_template" value="table">
@@ -504,6 +506,7 @@
                     </select></label>
                 <button type="submit" class="bg-accent-green text-white font-bold font-lato py-3 px-5 rounded-md hover:text-accent-green hover:bg-light-green transition-all">Pedir cotización</button>
             </form>
+            </details>
         </div>
     </section>
     <!-- Empresas End -->
@@ -512,9 +515,9 @@
 
     <!-- Section: FAQs Start -->
 
-    <section class="bg-positive text-negative py-20">
+    <section class="bg-positive text-negative py-8 md:py-20">
         <div class="container flex flex-col justify-center p-4 mx-auto md:p-8">
-            <h2 class="mb-12 text-4xl font-bold font-redHat text-center sm:text-5xl">Preguntas Frecuentes</h2>
+            <h2 class="mb-5 md:mb-12 text-3xl font-bold font-redHat text-center sm:text-5xl">Preguntas Frecuentes</h2>
             <div class="flex flex-col divide-y sm:px-8 lg:px-12 xl:px-32 divide-accent-green divide-opacity-20">
                 <details>
                     <summary class="py-2 font-lato font-semibold outline-none cursor-pointer decoration-[#1FA83Ad6] focus:underline underline-acc">¿Cómo puedo contratar el servicio de internet de Tortuinternet?</summary>
@@ -625,11 +628,11 @@
 
     <!-- Footer-Section-Start -->
 
-    <footer class="p-4 bg-sec-green md:p-8 lg:p-10 ">
+    <footer class="pie p-4 bg-sec-green md:p-8 lg:p-10 ">
     
         <!-- logo -->
         <a href="#" class="flex flex-col justify-center items-center text-2xl cursor-pointer mb-4">
-            <img class="w-[95px] lg:w-[36px] lg:hidden block rounded-full" src="./src/img/logo/tortuinternet_logo.png" alt="Logo de Tortuinternet">
+            <img class="w-[56px] lg:w-[36px] lg:hidden block rounded-full" src="./src/img/logo/tortuinternet_logo.png" alt="Logo de Tortuinternet">
             <h2 class=" text-[#fff] text-2xl ml-2 font-bold hidden lg:block">Tortuinternet</h2>    
             <p class=" text-white text-lg font-lato font-light">Más de 10 años conectándote.</p>
         </a>
@@ -638,9 +641,9 @@
         <div class="bg-accent-green bg-opacity-15 rounded-xl overflow-hidden block md:flex md:flex-row-reverse gap-4 p-5 shadow-2xl mb-4">
 
             <!-- #1 Box -->
-            <div class="px-6 pt-6 text-white mx-auto p-8 grid place flex-[2] md:flex-[2] lg:flex-[3]">
+            <div class="px-6 pt-6 text-white mx-auto p-2 md:p-8 grid place flex-[2] md:flex-[2] lg:flex-[3]">
                 <!-- Social media icons container -->
-                <div class="mb-6 flex justify-center space-x-2">
+                <div class="mb-3 md:mb-6 flex justify-center space-x-2">
                 <!-- facebook -->
                 <a href="https://www.facebook.com/tortuinternet" target="_blank" class="hover:text-accent-green transition-colors">
                     <i class='bx bxl-facebook-circle text-5xl'></i>
@@ -659,7 +662,7 @@
                 </div>
     
                 <!-- Newsletter sign-up form -->
-                <div class=" mb-14"> 
+                <div class="mb-4 md:mb-14"> 
                 <form action="https://formsubmit.co/tortuinternet.facturacion@gmail.com" method="POST">
                     <div class="flex flex-col lg:flex-row m-1">
                         <div class=" text-center lg:text-end m-1 w-full lg:w-[50%] pe-4 self-center">
@@ -672,7 +675,7 @@
                 <div class=" w-full h-min my-auto justify-start flex flex-col lg:flex-row self-center" >
                     <input type="email" name="email" required class="w-full mb-4 lg:mb-0 lg:w-[50%] h-8 rounded-md ps-2 me-6 justify-center" id="exampleFormControlInputEmail" placeholder="Ingresá tu email" />
                     <button class=" bg-accent-green px-3 h-8 rounded-md font-bold font-lato text-white hover:text-accent-green hover:bg-light-green hover:outline hover:outline-1" type="submit" value="email">
-                        Suscribite!
+                        Suscribirme
                     </button>
                 </div>
             
@@ -682,14 +685,14 @@
             </div>
 
             <!-- #2 Box - Additional - Links -->
-            <div class="p-5 w-full mx-auto flex-1 md:flex-[2] lg:flex-1">
+            <div class="pie-links md:p-5 w-full mx-auto flex-1 md:flex-[2] lg:flex-1">
 
                 <ul class="text-center md:text-start text-white font-semibold mb-10">
                     <a class="opacity-45 p-2 sm:p-0 hover:opacity-100 hover:underline hover:transition-opacity hover:text-lg transition-colors duration-300 hover:text-accent-green" aria-label="Trabaja Con Nosotros" title="Trabaja Con Nosotros" href="https://forms.gle/bnAoxSVbg1dyfFvk8"><li>Trabaja con Nosotros</li></a>
                     <a class="opacity-45 p-2 sm:p-0 hover:opacity-100 hover:underline hover:transition-opacity hover:text-lg transition-colors duration-300 hover:text-accent-green" aria-label="Internet Corporativo" title="Internet Corporativo" href="#empresas"><li>Internet para empresas</li></a>
                     <a class="opacity-45 p-2 sm:p-0 hover:opacity-100 hover:underline hover:transition-opacity hover:text-lg transition-colors duration-300 hover:text-accent-green" aria-label="Atencion Al Cliente" title="Atencion Al Cliente" href="https://wa.link/dmgdyn"><li>Atención al cliente</li></a>
                     <a class="opacity-45 p-2 sm:p-0 hover:opacity-100 hover:underline hover:transition-opacity hover:text-lg transition-colors duration-300 hover:text-accent-green" aria-label="Terminos y Condiciones" title="Terminos y Condiciones" href="./src/data/CONDICIONES Y POLÍTICAS PARA LA CONTRATACIÓN DEL SERVICIO (3).pdf" target="_blank"><li>Condiciones para la Contratación del Servicio</li></a>
-                    <a class="opacity-45 p-2 sm:p-0 hover:opacity-100 hover:underline hover:transition-opacity hover:text-lg transition-colors duration-300 hover:text-accent-green" aria-label="Politica de privacidad" title="Politica de privacidad" href="./src/data/Politica-de-privacidad-2.pdf" target="_blank"><li>Politica de privacidad</li></a>
+                    <a class="opacity-45 p-2 sm:p-0 hover:opacity-100 hover:underline hover:transition-opacity hover:text-lg transition-colors duration-300 hover:text-accent-green" aria-label="Politica de privacidad" title="Politica de privacidad" href="./src/data/Politica-de-privacidad-2.pdf" target="_blank"><li>Política de privacidad</li></a>
                 </ul>
 
                 <dl class="text-center md:text-start text-sm text-white">
@@ -719,6 +722,26 @@
     <!-- SwiperJs-Scripts -->
     <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
     <script>
+        // Formulario de empresas: abierto en computadora, plegado en celular
+        if (window.matchMedia('(min-width: 1024px)').matches) {
+            document.querySelector('.empresas-pedido').open = true;
+        }
+        // Puntitos de los carruseles que se deslizan con el dedo
+        document.querySelectorAll('.desliza').forEach(function (c) {
+            var puntos = document.createElement('div');
+            puntos.className = 'puntos';
+            puntos.setAttribute('aria-hidden', 'true');
+            Array.from(c.children).forEach(function () { puntos.appendChild(document.createElement('i')); });
+            c.after(puntos);
+            function marcar() {
+                var fin = c.scrollWidth - c.clientWidth;
+                var n = fin > 0 ? Math.round(c.scrollLeft / fin * (c.children.length - 1)) : 0;
+                Array.from(puntos.children).forEach(function (p, i) { p.classList.toggle('activo', i === n); });
+            }
+            c.addEventListener('scroll', marcar, { passive: true });
+            marcar();
+        });
+
         var swiper = new Swiper(".mySwiper", {
             slidesPerView: 1,
             loop: true,

@@ -154,36 +154,26 @@
     <!-- WhatsApp Float -->
 
     <!-- Hero-Section-Start -->
-    <section class="hero bg-sec-green h-[90vh] grid grid-cols-1 lg:grid-cols-2 p-4 lg:pt-[5rem] gap-0 lg:gap-4" id="land">
+    <section class="portada" id="land">
 
-        <!-- Greeter-box -->
-        <div class="flex flex-col justify-end md:justify-center text-center lg:text-start mb-0 md:ps-20">
-            <h1 class="text-5xl text-white font-black font-redHat lg:text-start mb-2 leading-snug">Internet para toda tu casa, al mismo tiempo</h1>
-            <h2 class="text-white font-semibold text-3xl mb-6">Fibra óptica con instalación sin costo</h2>
-            <h3 class="text-white font-lato font-light text-xl">Más de 10 años conectándote. Te atienden personas, por WhatsApp o en el local.</h3>
-        </div>
-
-        <!-- Newsletter-box -->
-        <div class="lg:px-10 lg:pb-16 content-center">
-
-            <div class="space-y-2 text-sm pt-0 lg:flex-row">
-                
-                <p class="text-base font-redHat font-bold text-center text-white">
-                    ¡Suscribite para recibir promociones!
-                </p>
-                
-                <form action="https://formsubmit.co/tortuinternet.facturacion@gmail.com" method="POST" class=" px-8">
-                    
-                    <div class="relative">
-                        <input type="email" name="email" placeholder="Ingresá tu email" class="w-full py-2 ps-4 rounded-md"/>
-                        <button class=" bg-accent-green py-1 px-3 absolute right-1 top-1 rounded-md font-bold font-lato text-white hover:text-accent-green hover:bg-light-green hover:outline hover:outline-1 " type="submit" value="email">
-                            Suscribirse
-                        </button>
-                    </div>
-                    
-                </form>
+        <div class="portada-texto">
+            <h1 class="font-redHat font-black text-white">Internet para toda tu casa, al mismo tiempo</h1>
+            <p class="portada-sub text-white font-semibold">Fibra óptica con <span>instalación gratis</span></p>
+            <p class="text-white font-lato text-xl">Más de 10 años conectándote. Te atienden personas, por WhatsApp o en el local.</p>
+            <div class="portada-botones">
+                <a href="https://api.whatsapp.com/send?phone=5491163987663&text=Hola,%20quiero%20consultar%20la%20cobertura%20en%20mi%20domicilio." target="_blank" rel="noopener noreferrer" class="portada-btn bg-white text-sec-green">Consultá tu cobertura</a>
+                <a href="#plans" class="portada-btn text-white border-2 border-white">Ver planes</a>
             </div>
         </div>
+
+        <!-- Señal: arcos de la marca -->
+        <svg class="portada-senal" viewBox="0 0 300 300" fill="none" aria-hidden="true">
+            <path d="M300 14A286 286 0 0 0 14 300" stroke="#17502F" stroke-width="28"/>
+            <path d="M300 74A226 226 0 0 0 74 300" stroke="#1FA83A" stroke-width="28"/>
+            <path d="M300 134A166 166 0 0 0 134 300" stroke="#3DDC5A" stroke-width="28"/>
+        </svg>
+
+        <img class="portada-foto" src="./src/img/portada-familia.jpg" alt="Familia sonriendo en el living de su casa">
 
     </section>
     <!-- Hero-Section-End -->

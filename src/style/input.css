@@ -18,6 +18,37 @@
   display: flex;
 }
 
+.menu-abrir .bx-x,
+#sidebar-active:checked + .menu-abrir .bx-menu { display: none; }
+#sidebar-active:checked + .menu-abrir .bx-x { display: inline; }
+
+.menu-celu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  width: min(270px, 100%);
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+.menu-celu > a { padding: 11px 14px; border-radius: 8px; font-weight: 700; font-size: 16px; line-height: 1.35; color: #0E3B22; }
+.menu-celu > a:hover, .menu-celu > a:active { background: #E3F1E4; }
+.menu-botones { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 6px; padding-top: 10px; border-top: 1px solid #D3E3D5; }
+.menu-botones a { background: #157A36; color: #fff; font-weight: 700; font-size: 16px; text-align: center; border-radius: 8px; padding: 11px 6px; }
+.menu-fondo { display: none; }
+#sidebar-active:checked ~ .menu-fondo { display: block; position: fixed; inset: 0; z-index: 55; }
+
+@media (min-width: 1024px) {
+  .menu-celu, .menu-abrir, #sidebar-active:checked ~ .menu-celu { display: none !important; }
+}
+
+section[id] { scroll-margin-top: 76px; }
+#land { scroll-margin-top: 0; }
+
 /* whatsapp-floating-styles */
 
 .whatsapp {
@@ -259,7 +290,14 @@
 .resenas-pedido h3 { font-weight: 800; font-size: 22px; }
 .resenas-pedido p { font-size: 18px; flex-grow: 1; }
 .estrellas { width: 120px; height: 24px; }
-.resenas-todas { display: block; margin-top: 20px; font-weight: 700; text-decoration: underline; }
+.form-opinion { scroll-margin-top: 88px; background: #fff; border-radius: 16px; padding: 24px; margin-top: 20px; display: grid; gap: 14px; }
+.form-opinion[hidden] { display: none; }
+.form-opinion h3 { font-weight: 800; font-size: 21px; }
+.form-opinion label { font-weight: 700; font-size: 16px; }
+.form-opinion input[type="text"], .form-opinion textarea { display: block; width: 100%; margin-top: 6px; padding: 12px; font-weight: 400; font-size: 16px; border: 1px solid #8FA596; border-radius: 6px; color: #12261B; }
+.form-opinion input.hidden { display: none; }
+.form-opinion .permiso { display: flex; gap: 10px; align-items: flex-start; font-weight: 400; }
+.form-opinion .permiso input { width: 20px; height: 20px; flex-shrink: 0; margin-top: 2px; }
 
 .cierre { background: #FFCC00; color: #12261B; text-align: center; padding: 56px 24px; }
 .cierre p { font-size: 18px; margin: 12px 0 24px; }
@@ -272,6 +310,9 @@
   .pasos ol { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 40px; }
   .cobertura { grid-template-columns: 1fr 1fr; gap: 64px; padding: 72px max(80px, calc((100vw - 1200px) / 2)); align-items: center; }
   .elegirnos h2, .resenas h2 { font-size: 44px; }
+  .form-opinion { grid-template-columns: 1fr 1fr; }
+  .form-opinion h3, .form-opinion .ancho { grid-column: 1 / -1; }
+  .form-opinion .btn-verde { justify-self: start; }
   .elegirnos-iconos { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .elegirnos-motivos { grid-template-columns: repeat(4, minmax(0, 1fr)); }
   .resenas-grilla { grid-template-columns: repeat(3, minmax(0, 1fr)); }
@@ -352,7 +393,6 @@
   .resenas-pedido p { font-size: 16px; }
   .resenas-pedido .btn-verde { padding: 11px 18px; font-size: 16px; }
   .estrellas { width: 95px; height: 19px; }
-  .resenas-todas { margin-top: 12px; }
 
   .empresas-foto { height: 190px; margin-bottom: 18px; }
   .cierre { padding: 32px 24px; }

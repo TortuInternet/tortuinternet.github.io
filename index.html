@@ -96,8 +96,9 @@
 
             <input type="checkbox" id="sidebar-active">
 
-            <label for="sidebar-active" class="block font-bold p-5 ">
+            <label for="sidebar-active" class="menu-abrir block font-bold p-5 cursor-pointer" aria-label="Abrir o cerrar el menú">
                 <i class='bx bx-menu font-medium text-negative text-3xl'></i>
+                <i class='bx bx-x font-medium text-negative text-3xl'></i>
             </label>
 
             <!-- links-wrapper-desktop -->
@@ -121,27 +122,19 @@
             </div>
 
             <!-- links-wrapper-mob -->
-            <div class="links-container hidden bg-white flex-col items-start fixed top-[7px] right-1 z-50 w-[300px] h-[100vh] rounded-r-md shadw"> 
-
-                <!-- menu-click-function  -->
-                <label for="sidebar-active" class="block px-5">
-                    <i class='bx bx-x font-medium text-negative text-3xl my-[14px]'></i>
-                </label>
-
-                <!-- Links -->
-                <a class="font-bold text-negative hover:text-white active:bg-accent-green hover:bg-accent-green box-border h-auto w-full px-7 py-8 justify-start" href="#plans" >Planes</a>
-                <a class="font-bold text-negative hover:text-white active:bg-accent-green hover:bg-accent-green box-border h-auto w-full px-7 py-8 justify-start" href="#beneficios" >Beneficios</a>
-                <a class="font-bold text-negative hover:text-white active:bg-accent-green hover:bg-accent-green box-border h-auto w-full px-7 py-8 justify-start" href="#empresas" >Empresas</a>
-                <a class="font-bold text-negative hover:text-white active:bg-accent-green hover:bg-accent-green box-border h-auto w-full px-7 py-8 justify-start" href="https://forms.gle/bnAoxSVbg1dyfFvk8" >Trabaja Con Nosotros</a>
-
-                <!-- Pay -->
-                <a href="https://portal.tortuinternet.com.ar" target="_blank" rel="noopener noreferrer" class="font-bold font-lato text-white bg-accent-green hover:text-accent-green hover:bg-light-green hover:outline hover:outline-1 box-border h-auto w-5/6 px-7 py-4 text-center mx-auto mt-16 rounded-md transition-all">Botón de pago</a>
-
-                <!-- Contact -->
-                <a class="font-bold font-lato text-white hover:text-accent-green hover:bg-light-green hover:outline hover:outline-1 box-border h-auto w-5/6 px-7 py-4 text-center mx-auto mt-10 bg-accent-green rounded-md" href="https://api.whatsapp.com/send?phone=5491163987663&text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20planes." >Contactanos</a>
-                
+            <label for="sidebar-active" class="menu-fondo" aria-hidden="true"></label>
+            <div class="links-container menu-celu">
+                <a href="#plans">Planes</a>
+                <a href="#cobertura">Consultá tu cobertura</a>
+                <a href="#beneficios">Por qué elegirnos</a>
+                <a href="#empresas">Empresas</a>
+                <a href="https://forms.gle/bnAoxSVbg1dyfFvk8" target="_blank" rel="noopener noreferrer">Trabajá con nosotros</a>
+                <div class="menu-botones">
+                    <a href="https://portal.tortuinternet.com.ar" target="_blank" rel="noopener noreferrer">Pagar</a>
+                    <a href="https://api.whatsapp.com/send?phone=5491163987663&text=Hola,%20quisiera%20m%C3%A1s%20informaci%C3%B3n%20sobre%20planes." target="_blank" rel="noopener noreferrer">Contacto</a>
+                </div>
             </div>
-            
+
         </nav>
         
     </header>
@@ -466,9 +459,23 @@
                 <blockquote>“Excelente servicio, desde asesoría, instalación y calidad. Súper recomiendo.”</blockquote>
                 <figcaption><strong>Dana M.</strong> · Opinión en Google</figcaption></figure>
             <div class="resenas-pedido"><h3>¿Ya sos cliente?</h3><p>Contá tu experiencia y ayudá a otros vecinos a elegir.</p>
-                <a href="https://search.google.com/local/writereview?placeid=ChIJv9bqq_SjvJURcs2eK3pfErk" target="_blank" rel="noopener noreferrer" class="btn-verde">Dejar mi opinión</a></div>
+                <a href="#form-opinion" class="btn-verde" id="abrir-opinion">Dejar mi opinión</a></div>
         </div>
-        <a class="resenas-todas" href="https://www.google.com/maps?cid=13335826424919936370" target="_blank" rel="noopener noreferrer">Ver todas las opiniones en Google</a>
+        <form id="form-opinion" class="form-opinion" action="https://formsubmit.co/tortuinternet.facturacion@gmail.com" method="POST">
+            <h3>Contanos tu experiencia</h3>
+            <input type="hidden" name="_subject" value="Opinión de un cliente desde la web">
+            <input type="hidden" name="_template" value="table">
+            <input type="text" name="_honey" class="hidden" tabindex="-1" autocomplete="off">
+            <label>Nombre y apellido
+                <input type="text" name="Nombre" required autocomplete="name"></label>
+            <label>Localidad
+                <input type="text" name="Localidad" required></label>
+            <label class="ancho">Tu opinión
+                <textarea name="Opinion" rows="4" required></textarea></label>
+            <label class="ancho permiso"><input type="checkbox" name="Permite_publicar" value="Sí">
+                <span>Autorizo a publicar mi opinión con mi nombre y la inicial de mi apellido.</span></label>
+            <button type="submit" class="btn-verde">Enviar</button>
+        </form>
     </section>
 
 
@@ -725,6 +732,18 @@
         if (window.matchMedia('(min-width: 1024px)').matches) {
             document.querySelector('.empresas-pedido').open = true;
         }
+        // Menú del celular: se cierra al elegir una opción
+        document.querySelectorAll('.menu-celu a').forEach(function (l) {
+            l.addEventListener('click', function () { document.getElementById('sidebar-active').checked = false; });
+        });
+        // Formulario de opiniones: aparece al tocar el botón
+        var opinion = document.getElementById('form-opinion');
+        opinion.hidden = true;
+        document.getElementById('abrir-opinion').addEventListener('click', function (e) {
+            e.preventDefault();
+            opinion.hidden = false;
+            opinion.scrollIntoView({ behavior: 'smooth', block: 'start' });
+        });
         // Puntitos de los carruseles que se deslizan con el dedo
         document.querySelectorAll('.desliza').forEach(function (c) {
             var puntos = document.createElement('div');

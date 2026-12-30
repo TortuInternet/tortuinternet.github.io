@@ -606,10 +606,6 @@ video {
   left: 1%;
 }
 
-.right-1{
-  right: 0.25rem;
-}
-
 .right-4{
   right: 1rem;
 }
@@ -624,10 +620,6 @@ video {
 
 .top-\[1\%\]{
   top: 1%;
-}
-
-.top-\[7px\]{
-  top: 7px;
 }
 
 .z-50{
@@ -649,11 +641,6 @@ video {
 .mx-auto{
   margin-left: auto;
   margin-right: auto;
-}
-
-.my-\[14px\]{
-  margin-top: 14px;
-  margin-bottom: 14px;
 }
 
 .my-auto{
@@ -697,20 +684,8 @@ video {
   margin-top: 0.25rem;
 }
 
-.mt-10{
-  margin-top: 2.5rem;
-}
-
-.mt-16{
-  margin-top: 4rem;
-}
-
 .mt-2{
   margin-top: 0.5rem;
-}
-
-.box-border{
-  box-sizing: border-box;
 }
 
 .block{
@@ -753,16 +728,8 @@ video {
   height: 2rem;
 }
 
-.h-\[100vh\]{
-  height: 100vh;
-}
-
 .h-\[90\%\]{
   height: 90%;
-}
-
-.h-auto{
-  height: auto;
 }
 
 .h-full{
@@ -782,16 +749,8 @@ video {
   width: 4rem;
 }
 
-.w-5\/6{
-  width: 83.333333%;
-}
-
 .w-\[290px\]{
   width: 290px;
-}
-
-.w-\[300px\]{
-  width: 300px;
 }
 
 .w-\[56px\]{
@@ -870,10 +829,6 @@ video {
   place-items: center;
 }
 
-.items-start{
-  align-items: flex-start;
-}
-
 .items-center{
   align-items: center;
 }
@@ -941,11 +896,6 @@ video {
 
 .rounded-xl{
   border-radius: 0.75rem;
-}
-
-.rounded-r-md{
-  border-top-right-radius: 0.375rem;
-  border-bottom-right-radius: 0.375rem;
 }
 
 .border{
@@ -1028,11 +978,6 @@ video {
 .px-6{
   padding-left: 1.5rem;
   padding-right: 1.5rem;
-}
-
-.px-7{
-  padding-left: 1.75rem;
-  padding-right: 1.75rem;
 }
 
 .py-10{
@@ -1267,6 +1212,86 @@ video {
 
 #sidebar-active:checked ~ .links-container {
   display: flex;
+}
+
+.menu-abrir .bx-x,
+#sidebar-active:checked + .menu-abrir .bx-menu {
+  display: none;
+}
+
+#sidebar-active:checked + .menu-abrir .bx-x {
+  display: inline;
+}
+
+.menu-celu {
+  display: none;
+  position: absolute;
+  top: calc(100% + 8px);
+  right: 0;
+  z-index: 60;
+  width: min(270px, 100%);
+  flex-direction: column;
+  background: #fff;
+  border-radius: 12px;
+  padding: 8px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.menu-celu > a {
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 1.35;
+  color: #0E3B22;
+}
+
+.menu-celu > a:hover, .menu-celu > a:active {
+  background: #E3F1E4;
+}
+
+.menu-botones {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 6px;
+  padding-top: 10px;
+  border-top: 1px solid #D3E3D5;
+}
+
+.menu-botones a {
+  background: #157A36;
+  color: #fff;
+  font-weight: 700;
+  font-size: 16px;
+  text-align: center;
+  border-radius: 8px;
+  padding: 11px 6px;
+}
+
+.menu-fondo {
+  display: none;
+}
+
+#sidebar-active:checked ~ .menu-fondo {
+  display: block;
+  position: fixed;
+  inset: 0;
+  z-index: 55;
+}
+
+@media (min-width: 1024px) {
+  .menu-celu, .menu-abrir, #sidebar-active:checked ~ .menu-celu {
+    display: none !important;
+  }
+}
+
+section[id] {
+  scroll-margin-top: 76px;
+}
+
+#land {
+  scroll-margin-top: 0;
 }
 
 /* whatsapp-floating-styles */
@@ -1721,11 +1746,58 @@ video {
   height: 24px;
 }
 
-.resenas-todas {
-  display: block;
+.form-opinion {
+  scroll-margin-top: 88px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
   margin-top: 20px;
+  display: grid;
+  gap: 14px;
+}
+
+.form-opinion[hidden] {
+  display: none;
+}
+
+.form-opinion h3 {
+  font-weight: 800;
+  font-size: 21px;
+}
+
+.form-opinion label {
   font-weight: 700;
-  text-decoration: underline;
+  font-size: 16px;
+}
+
+.form-opinion input[type="text"], .form-opinion textarea {
+  display: block;
+  width: 100%;
+  margin-top: 6px;
+  padding: 12px;
+  font-weight: 400;
+  font-size: 16px;
+  border: 1px solid #8FA596;
+  border-radius: 6px;
+  color: #12261B;
+}
+
+.form-opinion input.hidden {
+  display: none;
+}
+
+.form-opinion .permiso {
+  display: flex;
+  gap: 10px;
+  align-items: flex-start;
+  font-weight: 400;
+}
+
+.form-opinion .permiso input {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
+  margin-top: 2px;
 }
 
 .cierre {
@@ -1772,6 +1844,18 @@ video {
 
   .elegirnos h2, .resenas h2 {
     font-size: 44px;
+  }
+
+  .form-opinion {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .form-opinion h3, .form-opinion .ancho {
+    grid-column: 1 / -1;
+  }
+
+  .form-opinion .btn-verde {
+    justify-self: start;
   }
 
   .elegirnos-iconos {
@@ -2072,10 +2156,6 @@ video {
     height: 19px;
   }
 
-  .resenas-todas {
-    margin-top: 12px;
-  }
-
   .empresas-foto {
     height: 190px;
     margin-bottom: 18px;
@@ -2313,11 +2393,6 @@ video {
   animation: pulse 2s cubic-bezier(0.4, 0, 0.6, 1) infinite;
 }
 
-.hover\:bg-accent-green:hover{
-  --tw-bg-opacity: 1;
-  background-color: rgb(31 168 58 / var(--tw-bg-opacity));
-}
-
 .hover\:bg-light-green:hover{
   --tw-bg-opacity: 1;
   background-color: rgb(227 241 228 / var(--tw-bg-opacity));
@@ -2336,11 +2411,6 @@ video {
 .hover\:text-sec-green:hover{
   --tw-text-opacity: 1;
   color: rgb(14 59 34 / var(--tw-text-opacity));
-}
-
-.hover\:text-white:hover{
-  --tw-text-opacity: 1;
-  color: rgb(255 255 255 / var(--tw-text-opacity));
 }
 
 .hover\:underline:hover{
@@ -2367,11 +2437,6 @@ video {
 
 .focus\:underline:focus{
   text-decoration-line: underline;
-}
-
-.active\:bg-accent-green:active{
-  --tw-bg-opacity: 1;
-  background-color: rgb(31 168 58 / var(--tw-bg-opacity));
 }
 
 @media (min-width: 640px){
